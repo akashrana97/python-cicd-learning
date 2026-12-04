@@ -1,4 +1,4 @@
-from calculator import add, subtract, multiply
+from calculator import add, subtract, multiply, division
 
 
 def test_add():
@@ -11,3 +11,6 @@ def test_subtract():
 
 def test_multiply():
     assert multiply(10, 5) == 50
+
+def test_division():
+    assert division(10,5) == 2
