@@ -1,4 +1,5 @@
-from calculator import add, subtract, multiply, division, power, modulus
+
+from calculator import add, division, modulus, multiply, power, subtract
 
 
 def test_add():
